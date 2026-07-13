@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://joy-web-artisans.lovable.app/sitemap.xml
